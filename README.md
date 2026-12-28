@@ -1,6 +1,12 @@
-# Mapa de estudos
+# labs-doc
 
-Uma linha por item. Origem: **backlog** (STUDY_BACKLOG do mercatus-doc), **roadmap** (fase do IMPLEMENTATION_ROADMAP), **tecnologia** (TECHNOLOGY), **mercado** (pesquisa de 2026).
+Repositório de estudos de arquitetura. Este README tem o mapa geral: os projetos de estudo, o que cada um cobre e o que precisa estar pronto antes de cada um.
+
+Arquivos:
+- `README.md`: este mapa geral.
+- `cloud.md`: notas de nuvem (AWS e GCP), usadas pelo projeto 8.
+
+Origem dos itens: **backlog** (STUDY_BACKLOG do mercatus-doc), **roadmap** (fase do IMPLEMENTATION_ROADMAP), **tecnologia** (TECHNOLOGY), **mercado** (pesquisa de 2026).
 
 ## Projetos ativos
 
