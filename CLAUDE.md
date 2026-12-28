@@ -4,7 +4,7 @@ Instruções para o Claude ao trabalhar neste repositório.
 
 ## O que é este repositório
 
-`labs-doc` é o repositório de estudos de arquitetura do Guilherme. Ele organiza os projetos de estudo derivados do backlog do `mercatus-doc`, mais os temas que o mercado pede.
+`labs-doc` é o repositório de estudos de arquitetura do Guilherme. Ele organiza os projetos de estudo, os temas que o mercado pede e as dependências entre eles. Este repositório não tem relação com outros repositórios do Guilherme: não referencie outros projetos nem seus documentos.
 
 ## Arquivos
 
@@ -15,7 +15,7 @@ Instruções para o Claude ao trabalhar neste repositório.
 
 - Escrever em português.
 - Cada projeto tem uma tabela com três colunas: item, origem e status.
-- Origem usa um destes valores: **backlog**, **roadmap** (com a fase), **tecnologia**, **mercado** ou **pedido do usuário**.
+- Origem usa um destes valores: **estudo**, **mercado** ou **pedido do usuário**.
 - Projetos pausados não são marcados como concluídos. Ficam como pausados, com os itens listados.
 - Projetos pausados: Kafka (P-K), Saga (P-S) e OAuth2/Keycloak (P-A).
 - Docker e REST não viram projetos de estudo, porque o Guilherme já domina os dois. Eles só entram como dependência, quando for o caso.
