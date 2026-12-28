@@ -223,3 +223,40 @@ Uma linha por item. Origem: **backlog** (STUDY_BACKLOG do mercatus-doc), **roadm
 | OAuth2, OIDC, JWT, RBAC, BOLA e IDOR | roadmap, Fase 6 | pausado |
 | Keycloak pronto para ambientes reais (TLS, secret em cofre, realm sem usuários) | backlog, plataforma | pausado |
 | Papéis por client no token (`fullScopeAllowed=false`) | backlog, plataforma | pausado |
+
+---
+
+## Dependências entre projetos
+
+O que precisa estar pronto ou estudado antes de cada projeto. Docker e REST não entram aqui, porque já são conhecimento seu.
+
+| Projeto | Precisa estar pronto antes | Observação |
+|---|---|---|
+| 1 Observabilidade base (Compose) | nada | pode começar já |
+| 1 Observabilidade em Kubernetes | 7 Kubernetes | estudar K8s antes |
+| 2 Mensageria: RabbitMQ | nada | roda em Compose |
+| 2 Mensageria: SQS e EventBridge | 8 Nuvem (conta AWS) | |
+| 3 Resiliência, falhas em Compose | nada | melhor depois de 1, para ver o efeito |
+| 3 Chaos Mesh | 7 Kubernetes | |
+| 4 APIs e contratos | nada | |
+| 5 Concorrência | nada além de Postgres | |
+| 6 Dados: Redis, OpenSearch, Mongo | nada | OpenSearch pede bastante RAM |
+| 6 Event Sourcing | 5 Concorrência | |
+| 6 CQRS por eventos | 2 Mensageria | Kafka pausado |
+| 7 Kubernetes | nada | |
+| 7 Argo Rollouts (canary) | 1 Observabilidade (métricas para promover) e 6 (migrations) | |
+| 8 Terraform e EKS | 7 Kubernetes | |
+| 8 DR (backup e restore) | 6 Dados | |
+| 8 Capacity planning | 9 Performance | |
+| 9 Performance | nada obrigatório | melhor depois de 6 e 1 |
+| 10 Arquitetura de código | nada | |
+| 11 Webhooks e timeouts de PSP | 3 Resiliência e 4 APIs | |
+| 11 Cupons | 5 Concorrência | |
+| 11 Push e SMS | 2 Mensageria | |
+| 11 Novas tentativas e antifraude | Saga (pausado) | |
+| 12 IA: RAG com pgvector | 6 Dados (Postgres) | |
+| 12 IA: observar LLM | 1 Observabilidade | |
+| 13 WAF, mTLS, service mesh, Kyverno | 7 Kubernetes | |
+| 13 Supply chain | 7 (pipeline e imagens) | |
+
+**Ordem sugerida:** 7 Kubernetes, depois 1 em Kubernetes. Em paralelo, podem começar 4, 5, 6 e 10, que não dependem de nada.
