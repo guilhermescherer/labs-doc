@@ -14,8 +14,7 @@ Instruções para o Claude ao trabalhar neste repositório.
 ## Regras de conteúdo
 
 - Escrever em português.
-- Cada projeto tem uma tabela com três colunas: item, origem e status.
-- Origem usa um destes valores: **estudo**, **mercado** ou **pedido do usuário**.
+- Cada projeto tem uma tabela com duas colunas: item e status.
 - Projetos pausados não são marcados como concluídos. Ficam como pausados, com os itens listados.
 - Projetos pausados: Kafka (P-K), Saga (P-S) e OAuth2/Keycloak (P-A).
 - Docker e REST não viram projetos de estudo, porque o Guilherme já domina os dois. Eles só entram como dependência, quando for o caso.
