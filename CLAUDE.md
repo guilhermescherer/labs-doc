@@ -9,7 +9,6 @@ Instruções para o Claude ao trabalhar neste repositório.
 ## Arquivos
 
 - `README.md`: arquivo principal. Tem os projetos ativos, os pausados e as dependências entre projetos. É o índice do repositório.
-- `cloud.md`: notas do projeto 8, Nuvem, IaC e operação.
 - `CLAUDE.md`: este arquivo.
 
 ## Regras de conteúdo
@@ -25,5 +24,5 @@ Instruções para o Claude ao trabalhar neste repositório.
 ## Regras de git
 
 - Branch principal: `main`.
-- Commit só quando o Guilherme pedir. Ao commitar, usar `tipo: título curto` em inglês, sem corpo, como `docs: add cloud notes`.
+- Commit só quando o Guilherme pedir. Ao commitar, usar `tipo: título curto` em inglês, sem corpo, como `docs: update study map`.
 - Antes de commitar, conferir o `git status` e incluir só os arquivos alterados na tarefa.

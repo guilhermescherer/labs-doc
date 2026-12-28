@@ -4,7 +4,7 @@ Repositório de estudos de arquitetura. Este README tem o mapa geral: os projeto
 
 Arquivos:
 - `README.md`: este mapa geral.
-- `cloud.md`: notas de nuvem (AWS e GCP), usadas pelo projeto 8.
+- `CLAUDE.md`: instruções para o Claude ao trabalhar neste repositório.
 
 Origem dos itens: **backlog** (STUDY_BACKLOG do mercatus-doc), **roadmap** (fase do IMPLEMENTATION_ROADMAP), **tecnologia** (TECHNOLOGY), **mercado** (pesquisa de 2026).
 
